@@ -121,7 +121,7 @@ bandit==1.9.1
 
 entrypoints==0.4
 
-idna==3.20
+idna==3.21
 certifi==2026.11.20  # sentry-sdk
 chardet==7.7.0
 requests==2.34.0
