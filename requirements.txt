@@ -95,7 +95,7 @@ djangorestframework==3.18.2
 djangorestframework-jsonapi==9.0.0
 django-smtp-ssl==1.0
 
-inflection==0.5.1
+inflection==0.6.1
 unicodecsv==0.14.1
 
 # memcached
